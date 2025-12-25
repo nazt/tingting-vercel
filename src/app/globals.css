@@ -1,11 +1,11 @@
 @import "tailwindcss";
 
 :root {
-  --background: #0a0a0a;
-  --foreground: #ededed;
-  --accent: #3b82f6;
-  --accent-secondary: #10b981;
-  --muted: #71717a;
+  --background: #f0fdf4;
+  --foreground: #1e3a2f;
+  --accent: #10b981;
+  --accent-secondary: #14b8a6;
+  --muted: #4b6358;
 }
 
 @theme inline {
@@ -25,35 +25,35 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Custom scrollbar */
+/* Custom scrollbar - green pastel */
 ::-webkit-scrollbar {
   width: 8px;
 }
 
 ::-webkit-scrollbar-track {
-  background: #1a1a1a;
+  background: #dcfce7;
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #333;
+  background: #86efac;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #444;
+  background: #4ade80;
 }
 
-/* Gradient text */
+/* Gradient text - green spectrum */
 .gradient-text {
-  background: linear-gradient(135deg, #3b82f6 0%, #10b981 50%, #f59e0b 100%);
+  background: linear-gradient(135deg, #10b981 0%, #14b8a6 50%, #059669 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-/* Glow effect */
+/* Glow effect - green tint */
 .glow {
-  box-shadow: 0 0 40px rgba(59, 130, 246, 0.15);
+  box-shadow: 0 0 40px rgba(16, 185, 129, 0.15);
 }
 
 /* Card hover effect */
@@ -63,19 +63,14 @@ html {
 
 .card-hover:hover {
   transform: translateY(-4px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 20px 40px rgba(16, 185, 129, 0.12);
 }
 
-/* Timeline line */
-.timeline-line {
-  background: linear-gradient(180deg, #3b82f6, #10b981, #f59e0b);
-}
-
-/* Animated border */
+/* Animated border - green spectrum */
 @keyframes border-glow {
-  0%, 100% { border-color: #3b82f6; }
-  33% { border-color: #10b981; }
-  66% { border-color: #f59e0b; }
+  0%, 100% { border-color: #10b981; }
+  33% { border-color: #14b8a6; }
+  66% { border-color: #059669; }
 }
 
 .animate-border {
